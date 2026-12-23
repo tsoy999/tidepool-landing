@@ -3,7 +3,7 @@
 A landing page for a fictional app that shows cold-water swimmers when the sea is right for a swim.
 Portfolio demo: the product, the beaches and the tide data are made up.
 
-**Live demo:** [add your Vercel link here]
+**Live demo:** https://tsoy999.github.io/tidepool-landing/
 
 ![Screenshot](./public/screenshot.png)
 
@@ -33,7 +33,7 @@ Open http://localhost:3000.
 
 ## Deploy
 
-Push the repo to GitHub, then import it at [vercel.com/new](https://vercel.com/new). No settings needed.
+Pushing to `main` builds a static export and publishes it to GitHub Pages via `.github/workflows/deploy.yml`.
 
 ## Project structure
 
