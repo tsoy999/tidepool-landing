@@ -1,5 +1,6 @@
 import TideScrubber from "@/components/TideScrubber";
 import SignupForm from "@/components/SignupForm";
+import Link from "next/link";
 
 const FEATURES = [
   {
@@ -190,7 +191,10 @@ export default function Home() {
       <footer className="bg-deep py-10 text-sm text-mist">
         <div className="mx-auto flex max-w-6xl flex-col gap-2 px-6 sm:flex-row sm:justify-between">
           <p>Tidepool is a fictional product made as a portfolio demo.</p>
-          <p>Tide data on this page is simulated.</p>
+          <p>
+            More demos: <Link href="/dashboard" className="underline hover:text-buoy">Ops dashboard</Link> ·{" "}
+            <Link href="/shop" className="underline hover:text-buoy">Store</Link>
+          </p>
         </div>
       </footer>
     </>

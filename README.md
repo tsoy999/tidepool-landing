@@ -7,7 +7,15 @@ Portfolio demo: the product, the beaches and the tide data are made up.
 
 ![Screenshot](./public/screenshot.png)
 
-## What's inside
+## Pages
+
+| Page | What it shows |
+|---|---|
+| [Landing](https://tsoy999.github.io/tidepool-landing/) | Interactive SVG tide chart, waitlist form with validation |
+| [Ops dashboard](https://tsoy999.github.io/tidepool-landing/dashboard/) | Activity chart with hover, sortable/filterable table, role-based editing (Admin / Viewer) |
+| [Store](https://tsoy999.github.io/tidepool-landing/shop/) | Catalogue with category filter, search and sorting, cart drawer, checkout with validation |
+
+## What's inside (landing)
 
 - **Interactive tide chart in the hero.** Drag along the day to see tide height, water temperature and waves.
   Hours that are good for a swim are highlighted. Hand-built SVG, no chart library.
