@@ -12,8 +12,8 @@ Portfolio demo: the product, the beaches and the tide data are made up.
 | Page | What it shows |
 |---|---|
 | [Landing](https://tsoy999.github.io/tidepool-landing/) | Interactive SVG tide chart, waitlist form with validation |
-| [Ops dashboard](https://tsoy999.github.io/tidepool-landing/dashboard/) | Activity chart with hover, sortable/filterable table, role-based editing (Admin / Viewer) |
-| [Store](https://tsoy999.github.io/tidepool-landing/shop/) | Catalogue with category filter, search and sorting, cart drawer, checkout with validation |
+| [Ops dashboard](https://tsoy999.github.io/tidepool-landing/dashboard) | Activity chart with hover, sortable/filterable table, role-based editing (Admin / Viewer) |
+| [Store](https://tsoy999.github.io/tidepool-landing/shop) | Catalogue with category filter, search and sorting, cart drawer, checkout with validation |
 
 ## What's inside (landing)
 
